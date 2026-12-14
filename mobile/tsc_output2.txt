@@ -1,0 +1,548 @@
+app/(auth/)/forgot-password.tsx(6,33): error TS2307: Cannot find module '../../components/auth/PitchBackground' or its corresponding type declarations.
+app/(auth/)/forgot-password.tsx(7,36): error TS2307: Cannot find module '../../components/auth/ForgotPasswordForm' or its corresponding type declarations.
+app/(auth/)/forgot-password.tsx(8,23): error TS2307: Cannot find module '../../components/auth/Toast' or its corresponding type declarations.
+app/(auth/)/forgot-password.tsx(9,33): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+app/(auth/)/forgot-password.tsx(35,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(auth/)/forgot-password.tsx(40,13): error TS2607: JSX element class does not support attributes because it does not have a 'props' property.
+app/(auth/)/forgot-password.tsx(40,14): error TS2786: 'Text' cannot be used as a JSX component.
+  Its type '{ new (data?: string | undefined): Text; prototype: Text; }' is not a valid JSX element type.
+    Type '{ new (data?: string | undefined): Text; prototype: Text; }' is not assignable to type 'new (props: any, context: any) => Component<any, any, any>'.
+      Type 'Text' is missing the following properties from type 'Component<any, any, any>': context, setState, forceUpdate, render, and 2 more.
+app/(auth/)/forgot-password.tsx(41,13): error TS2607: JSX element class does not support attributes because it does not have a 'props' property.
+app/(auth/)/forgot-password.tsx(41,14): error TS2786: 'Text' cannot be used as a JSX component.
+  Its type '{ new (data?: string | undefined): Text; prototype: Text; }' is not a valid JSX element type.
+    Type '{ new (data?: string | undefined): Text; prototype: Text; }' is not assignable to type 'new (props: any, context: any) => Component<any, any, any>'.
+      Type 'Text' is missing the following properties from type 'Component<any, any, any>': context, setState, forceUpdate, render, and 2 more.
+app/(auth/)/forgot-password.tsx(49,9): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(auth/)/login.tsx(6,33): error TS2307: Cannot find module '../../components/auth/PitchBackground' or its corresponding type declarations.
+app/(auth/)/login.tsx(7,27): error TS2307: Cannot find module '../../components/auth/LoginForm' or its corresponding type declarations.
+app/(auth/)/login.tsx(8,23): error TS2307: Cannot find module '../../components/auth/Toast' or its corresponding type declarations.
+app/(auth/)/login.tsx(9,25): error TS2307: Cannot find module '../../hooks/useAuth' or its corresponding type declarations.
+app/(auth/)/login.tsx(10,128): error TS2307: Cannot find module '../../utils/biometric' or its corresponding type declarations.
+app/(auth/)/login.tsx(11,33): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+app/(auth/)/login.tsx(98,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(auth/)/login.tsx(103,13): error TS2607: JSX element class does not support attributes because it does not have a 'props' property.
+app/(auth/)/login.tsx(103,14): error TS2786: 'Text' cannot be used as a JSX component.
+  Its type '{ new (data?: string | undefined): Text; prototype: Text; }' is not a valid JSX element type.
+    Type '{ new (data?: string | undefined): Text; prototype: Text; }' is not assignable to type 'new (props: any, context: any) => Component<any, any, any>'.
+      Type 'Text' is missing the following properties from type 'Component<any, any, any>': context, setState, forceUpdate, render, and 2 more.
+app/(auth/)/login.tsx(104,13): error TS2607: JSX element class does not support attributes because it does not have a 'props' property.
+app/(auth/)/login.tsx(104,14): error TS2786: 'Text' cannot be used as a JSX component.
+  Its type '{ new (data?: string | undefined): Text; prototype: Text; }' is not a valid JSX element type.
+    Type '{ new (data?: string | undefined): Text; prototype: Text; }' is not assignable to type 'new (props: any, context: any) => Component<any, any, any>'.
+      Type 'Text' is missing the following properties from type 'Component<any, any, any>': context, setState, forceUpdate, render, and 2 more.
+app/(auth/)/login.tsx(112,9): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(design)/preview.tsx(169,3): error TS2305: Module '"lucide-react-native"' has no exported member 'SimCard'.
+app/(design)/preview.tsx(176,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Humidifier'.
+app/(design)/preview.tsx(177,3): error TS2305: Module '"lucide-react-native"' has no exported member 'AirPurifier'.
+app/(design)/preview.tsx(178,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Washer'.
+app/(design)/preview.tsx(179,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Dryer'.
+app/(design)/preview.tsx(180,3): error TS2724: '"lucide-react-native"' has no exported member named 'Fridge'. Did you mean 'Bridge'?
+app/(design)/preview.tsx(182,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Dishwasher'.
+app/(design)/preview.tsx(184,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Sink'.
+app/(design)/preview.tsx(185,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Shower'.
+app/(design)/preview.tsx(186,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Bathtub'.
+app/(design)/preview.tsx(191,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Desk'.
+app/(design)/preview.tsx(192,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Door'.
+app/(design)/preview.tsx(198,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Market'.
+app/(design)/preview.tsx(205,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Stadium'.
+app/(design)/preview.tsx(208,3): error TS2305: Module '"lucide-react-native"' has no exported member 'River'.
+app/(design)/preview.tsx(209,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Lake'.
+app/(design)/preview.tsx(210,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Island'.
+app/(design)/preview.tsx(212,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Glacier'.
+app/(design)/preview.tsx(213,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cave'.
+app/(design)/preview.tsx(214,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Canyon'.
+app/(design)/preview.tsx(215,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Valley'.
+app/(design)/preview.tsx(216,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Hill'.
+app/(design)/preview.tsx(217,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Peak'.
+app/(design)/preview.tsx(218,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Summit'.
+app/(design)/preview.tsx(220,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cliff'.
+app/(design)/preview.tsx(222,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Sand'.
+app/(design)/preview.tsx(223,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Dirt'.
+app/(design)/preview.tsx(228,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Seed'.
+app/(design)/preview.tsx(230,3): error TS2724: '"lucide-react-native"' has no exported member named 'Stick'. Did you mean 'Sticker'?
+app/(design)/preview.tsx(231,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Vine'.
+app/(design)/preview.tsx(232,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Moss'.
+app/(design)/preview.tsx(233,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Fern'.
+app/(design)/preview.tsx(234,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Algae'.
+app/(design)/preview.tsx(235,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Mushroom'.
+app/(design)/preview.tsx(236,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Lichen'.
+app/(design)/preview.tsx(237,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Coral'.
+app/(design)/preview.tsx(239,3): error TS2724: '"lucide-react-native"' has no exported member named 'Pearl'. Did you mean 'Ear'?
+app/(design)/preview.tsx(241,3): error TS2724: '"lucide-react-native"' has no exported member named 'Shark'. Did you mean 'Share'?
+app/(design)/preview.tsx(242,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Whale'.
+app/(design)/preview.tsx(243,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Dolphin'.
+app/(design)/preview.tsx(244,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Seal'.
+app/(design)/preview.tsx(245,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Penguin'.
+app/(design)/preview.tsx(246,3): error TS2724: '"lucide-react-native"' has no exported member named 'Bear'. Did you mean 'Ear'?
+app/(design)/preview.tsx(247,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Wolf'.
+app/(design)/preview.tsx(248,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Fox'.
+app/(design)/preview.tsx(249,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Deer'.
+app/(design)/preview.tsx(254,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Hamster'.
+app/(design)/preview.tsx(255,3): error TS2305: Module '"lucide-react-native"' has no exported member 'GuineaPig'.
+app/(design)/preview.tsx(256,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Chinchilla'.
+app/(design)/preview.tsx(257,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Ferret'.
+app/(design)/preview.tsx(258,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Hedgehog'.
+app/(design)/preview.tsx(259,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Otter'.
+app/(design)/preview.tsx(260,3): error TS2724: '"lucide-react-native"' has no exported member named 'Beaver'. Did you mean 'Beaker'?
+app/(design)/preview.tsx(261,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Raccoon'.
+app/(design)/preview.tsx(262,3): error TS2724: '"lucide-react-native"' has no exported member named 'Skunk'. Did you mean 'Sun'?
+app/(design)/preview.tsx(263,3): error TS2724: '"lucide-react-native"' has no exported member named 'Badger'. Did you mean 'Badge'?
+app/(design)/preview.tsx(264,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Wolverine'.
+app/(design)/preview.tsx(265,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Lynx'.
+app/(design)/preview.tsx(266,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Bobcat'.
+app/(design)/preview.tsx(267,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cougar'.
+app/(design)/preview.tsx(268,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Jaguar'.
+app/(design)/preview.tsx(269,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Leopard'.
+app/(design)/preview.tsx(270,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cheetah'.
+app/(design)/preview.tsx(271,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Lion'.
+app/(design)/preview.tsx(272,3): error TS2724: '"lucide-react-native"' has no exported member named 'Tiger'. Did you mean 'Timer'?
+app/(design)/preview.tsx(273,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Elephant'.
+app/(design)/preview.tsx(274,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Rhino'.
+app/(design)/preview.tsx(275,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Hippo'.
+app/(design)/preview.tsx(276,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Giraffe'.
+app/(design)/preview.tsx(277,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Zebra'.
+app/(design)/preview.tsx(278,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Antelope'.
+app/(design)/preview.tsx(279,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Buffalo'.
+app/(design)/preview.tsx(280,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Bison'.
+app/(design)/preview.tsx(281,3): error TS2724: '"lucide-react-native"' has no exported member named 'Moose'. Did you mean 'Mouse'?
+app/(design)/preview.tsx(282,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Elk'.
+app/(design)/preview.tsx(283,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Caribou'.
+app/(design)/preview.tsx(284,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Reindeer'.
+app/(design)/preview.tsx(285,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Camel'.
+app/(design)/preview.tsx(286,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Llama'.
+app/(design)/preview.tsx(287,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Alpaca'.
+app/(design)/preview.tsx(288,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Goat'.
+app/(design)/preview.tsx(289,3): error TS2724: '"lucide-react-native"' has no exported member named 'Sheep'. Did you mean 'Sheet'?
+app/(design)/preview.tsx(290,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cow'.
+app/(design)/preview.tsx(291,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Bull'.
+app/(design)/preview.tsx(292,3): error TS2724: '"lucide-react-native"' has no exported member named 'Horse'. Did you mean 'House'?
+app/(design)/preview.tsx(293,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Donkey'.
+app/(design)/preview.tsx(294,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Mule'.
+app/(design)/preview.tsx(295,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Pig'.
+app/(design)/preview.tsx(296,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Boar'.
+app/(design)/preview.tsx(297,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Chicken'.
+app/(design)/preview.tsx(298,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Rooster'.
+app/(design)/preview.tsx(299,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Duck'.
+app/(design)/preview.tsx(300,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Goose'.
+app/(design)/preview.tsx(301,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Turkey'.
+app/(design)/preview.tsx(302,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Swan'.
+app/(design)/preview.tsx(303,3): error TS2724: '"lucide-react-native"' has no exported member named 'Eagle'. Did you mean 'Angle'?
+app/(design)/preview.tsx(304,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Hawk'.
+app/(design)/preview.tsx(305,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Falcon'.
+app/(design)/preview.tsx(306,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Owl'.
+app/(design)/preview.tsx(307,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Vulture'.
+app/(design)/preview.tsx(308,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Condor'.
+app/(design)/preview.tsx(309,3): error TS2724: '"lucide-react-native"' has no exported member named 'Crow'. Did you mean 'Crown'?
+app/(design)/preview.tsx(310,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Raven'.
+app/(design)/preview.tsx(311,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Magpie'.
+app/(design)/preview.tsx(312,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Jay'.
+app/(design)/preview.tsx(313,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Woodpecker'.
+app/(design)/preview.tsx(314,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Hummingbird'.
+app/(design)/preview.tsx(315,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Sparrow'.
+app/(design)/preview.tsx(316,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Robin'.
+app/(design)/preview.tsx(317,3): error TS2305: Module '"lucide-react-native"' has no exported member 'BlueJay'.
+app/(design)/preview.tsx(318,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cardinal'.
+app/(design)/preview.tsx(319,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Finch'.
+app/(design)/preview.tsx(320,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Canary'.
+app/(design)/preview.tsx(321,3): error TS2724: '"lucide-react-native"' has no exported member named 'Parrot'. Did you mean 'Carrot'?
+app/(design)/preview.tsx(322,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Parakeet'.
+app/(design)/preview.tsx(323,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cockatiel'.
+app/(design)/preview.tsx(324,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Budgie'.
+app/(design)/preview.tsx(325,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Lovebird'.
+app/(design)/preview.tsx(326,3): error TS2724: '"lucide-react-native"' has no exported member named 'Conure'. Did you mean 'Cone'?
+app/(design)/preview.tsx(327,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Macaw'.
+app/(design)/preview.tsx(328,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Cockatoo'.
+app/(design)/preview.tsx(329,3): error TS2305: Module '"lucide-react-native"' has no exported member 'AfricanGrey'.
+app/(design)/preview.tsx(330,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Amazon'.
+app/(design)/preview.tsx(331,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Eclectus'.
+app/(design)/preview.tsx(332,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Pionus'.
+app/(design)/preview.tsx(333,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Caique'.
+app/(design)/preview.tsx(334,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Poicephalus'.
+app/(design)/preview.tsx(335,3): error TS2724: '"lucide-react-native"' has no exported member named 'Meyer'. Did you mean 'Eye'?
+app/(design)/preview.tsx(336,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Senegal'.
+app/(design)/preview.tsx(337,3): error TS2305: Module '"lucide-react-native"' has no exported member 'RedBellied'.
+app/(design)/preview.tsx(338,3): error TS2305: Module '"lucide-react-native"' has no exported member 'GreenCheeked'.
+app/(design)/preview.tsx(339,3): error TS2305: Module '"lucide-react-native"' has no exported member 'MaroonBellied'.
+app/(design)/preview.tsx(340,3): error TS2305: Module '"lucide-react-native"' has no exported member 'BlackCapped'.
+app/(design)/preview.tsx(341,3): error TS2305: Module '"lucide-react-native"' has no exported member 'WhiteBellied'.
+app/(design)/preview.tsx(342,3): error TS2305: Module '"lucide-react-native"' has no exported member 'PeachFaced'.
+app/(design)/preview.tsx(343,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Fischers'.
+app/(design)/preview.tsx(344,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Masked'.
+app/(design)/preview.tsx(345,3): error TS2305: Module '"lucide-react-native"' has no exported member 'BlackCheeked'.
+app/(design)/preview.tsx(346,3): error TS2305: Module '"lucide-react-native"' has no exported member 'Lilian'.
+app/(design)/preview.tsx(347,3): error TS2305: Module '"lucide-react-native"' has no exported member 'RedHeaded'.
+app/(design)/preview.tsx(348,3): error TS2305: Module '"lucide-react-native"' has no exported member 'YellowCollared'.
+app/(design)/preview.tsx(349,3): error TS2305: Module '"lucide-react-native"' has no exported member 'BlueMasked'.
+app/(design)/preview.tsx(350,3): error TS2305: Module '"lucide-react-native"' has no exported member 'GreyHeaded'.
+app/(design)/preview.tsx(351,3): error TS2305: Module '"lucide-react-native"' has no exported member 'RedFaced'.
+app/(design)/preview.tsx(352,3): error TS2305: Module '"lucide-react-native"' has no exported member 'OrangeFaced'.
+app/(design)/preview.tsx(353,3): error TS2305: Module '"lucide-react-native"' has no exported member 'YellowFaced'.
+app/(design)/preview.tsx(354,3): error TS2305: Module '"lucide-react-native"' has no exported member 'WhiteFaced'.
+app/(design)/preview.tsx(355,3): error TS2305: Module '"lucide-react-native"' has no exported member 'BlackFaced'.
+app/(design)/preview.tsx(374,8): error TS2307: Cannot find module '@/components/ui' or its corresponding type declarations.
+app/(design)/preview.tsx(375,45): error TS2307: Cannot find module '@/theme' or its corresponding type declarations.
+app/(design)/preview.tsx(445,47): error TS2304: Cannot find name 'hideToast'.
+app/(design)/preview.tsx(451,28): error TS2339: Property 'scrollTo' does not exist on type '((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>'.
+app/(design)/preview.tsx(521,9): error TS2322: Type 'RefObject<(((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'Ref<ScrollViewInstance> | undefined'.
+  Type 'RefObject<(((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'RefObject<ScrollViewInstance | null>'.
+    Type '(((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ ...; }>) | null' is not assignable to type 'ScrollViewInstance | null'.
+      Type '((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>' is not assignable to type 'ScrollViewInstance | null'.
+app/(design)/preview.tsx(715,31): error TS7006: Parameter 'code' implicitly has an 'any' type.
+app/(design)/preview.tsx(725,33): error TS7006: Parameter 'v' implicitly has an 'any' type.
+app/(design)/preview.tsx(726,31): error TS7006: Parameter 'code' implicitly has an 'any' type.
+app/(design)/preview.tsx(820,28): error TS2304: Cannot find name 'Fire'.
+app/(design)/preview.tsx(1026,30): error TS7006: Parameter 'id' implicitly has an 'any' type.
+app/(design)/preview.tsx(1068,27): error TS7006: Parameter 'index' implicitly has an 'any' type.
+app/(design)/preview.tsx(1086,52): error TS17001: JSX elements cannot have multiple attributes with the same name.
+app/(tabs)/coach/announcements.tsx(6,16): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/coach/attendance.tsx(6,16): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/coach/batch/[id].tsx(7,16): error TS2459: Module '"../../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/coach/batches.tsx(6,16): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/coach/dashboard.tsx(6,10): error TS2459: Module '"../../../components/ui/Card"' declares 'HeroCard' locally, but it is not exported.
+app/(tabs)/coach/dashboard.tsx(6,20): error TS2459: Module '"../../../components/ui/Card"' declares 'StatCard' locally, but it is not exported.
+app/(tabs)/coach/dashboard.tsx(6,30): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/coach/index.tsx(6,45): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+app/(tabs)/coach/index.tsx(22,15): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/coach/index.tsx(30,15): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/coach/index.tsx(39,13): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/coach/index.tsx(53,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/coach/index.tsx(91,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/coach/index.tsx(122,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/coach/matches.tsx(6,16): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/coach/profile.tsx(3,25): error TS2307: Cannot find module '../../../context/AuthContext' or its corresponding type declarations.
+app/(tabs)/parent/child/[id].tsx(7,16): error TS2459: Module '"../../../../components/ui/Card"' declares 'StatCard' locally, but it is not exported.
+app/(tabs)/parent/child/[id].tsx(7,26): error TS2459: Module '"../../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/parent/gallery.tsx(6,16): error TS2305: Module '"../../../components/ui/Card"' has no exported member 'GridCard'.
+app/(tabs)/parent/home.tsx(6,10): error TS2459: Module '"../../../components/ui/Card"' declares 'HeroCard' locally, but it is not exported.
+app/(tabs)/parent/home.tsx(6,20): error TS2459: Module '"../../../components/ui/Card"' declares 'StatCard' locally, but it is not exported.
+app/(tabs)/parent/home.tsx(6,30): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/parent/home.tsx(8,25): error TS2307: Cannot find module '../../../context/AuthContext' or its corresponding type declarations.
+app/(tabs)/parent/index.tsx(6,45): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+app/(tabs)/parent/index.tsx(22,15): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/parent/index.tsx(30,15): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/parent/index.tsx(39,13): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/parent/index.tsx(53,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/parent/index.tsx(78,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/parent/index.tsx(99,11): error TS2322: Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'MotiTransitionProp<any> | undefined'.
+  Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '({ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>) | DerivedValue<...>'.
+    Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type '{ type?: "spring" | undefined; } & { mass?: number | undefined; overshootClamping?: boolean | undefined; energyThreshold?: number | undefined; velocity?: number | undefined; reduceMotion?: ReduceMotion | undefined; ... 4 more ...; clamp?: undefined; } & { ...; } & { ...; } & Partial<...>'.
+      Type '{ type: "spring"; damping: number; stiffness: number; delay: number; }' is not assignable to type 'Partial<Record<string | number | symbol, TransitionConfig>>'.
+        Property 'type' is incompatible with index signature.
+          Type '"spring"' is not assignable to type 'TransitionConfig | undefined'.
+app/(tabs)/parent/matches.tsx(6,16): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/(tabs)/parent/profile.tsx(3,25): error TS2307: Cannot find module '../../../context/AuthContext' or its corresponding type declarations.
+app/(tabs)/parent/schedule.tsx(6,16): error TS2459: Module '"../../../components/ui/Card"' declares 'ListCard' locally, but it is not exported.
+app/_layout.tsx(39,34): error TS2322: Type '{ style: "light"; backgroundColor: string; }' is not assignable to type 'IntrinsicAttributes & StatusBarProps'.
+  Property 'backgroundColor' does not exist on type 'IntrinsicAttributes & StatusBarProps'.
+app/biometric.tsx(4,25): error TS2307: Cannot find module '../context/AuthContext' or its corresponding type declarations.
+app/biometric.tsx(7,10): error TS2724: '"../utils/biometric"' has no exported member named 'authenticateWithBiometric'. Did you mean 'authenticateBiometric'?
+app/index.tsx(76,54): error TS2322: Type 'AnimatedStyleHandle<{ transform: { scale: number; }[]; opacity: number; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+app/index.tsx(85,39): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 10 more ... | undefined'.
+app/index.tsx(86,52): error TS2322: Type 'AnimatedStyleHandle<{ transform: { scale: number; }[]; opacity: number; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+app/index.tsx(93,31): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: LinearGradientProps): LinearGradient', gave the following error.
+    Type 'AnimatedStyleHandle<{ transform: { translateX: number; }[]; opacity: number; }>' is not assignable to type 'StyleProp<Readonly<Partial<ViewStyle>>>'.
+  Overload 2 of 2, '(props: LinearGradientProps, context: any): LinearGradient', gave the following error.
+    Type 'AnimatedStyleHandle<{ transform: { translateX: number; }[]; opacity: number; }>' is not assignable to type 'StyleProp<Readonly<Partial<ViewStyle>>>'.
+app/login.tsx(4,25): error TS2307: Cannot find module '../context/AuthContext' or its corresponding type declarations.
+app/login.tsx(7,10): error TS2305: Module '"../utils/biometric"' has no exported member 'isBiometricAvailable'.
+components/auth/ForgotPasswordForm.tsx(233,15): error TS2322: Type '{ label: string; placeholder: string; value: string; onChangeText: (text: string) => void; error: string; icon: Element; autoCapitalize: "none"; keyboardType: string; autoComplete: "email" | "tel"; }' is not assignable to type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+  Property 'onChangeText' does not exist on type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'. Did you mean 'onChange'?
+components/auth/ForgotPasswordForm.tsx(311,15): error TS2322: Type '{ label: string; placeholder: string; value: string; onChangeText: (text: string) => void; error: string; secureTextEntry: true; showToggle: true; icon: Element; autoComplete: "new-password"; }' is not assignable to type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+  Property 'onChangeText' does not exist on type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'. Did you mean 'onChange'?
+components/auth/ForgotPasswordForm.tsx(330,44): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ weak: string; medium: string; strong: string; }'.
+  No index signature with a parameter of type 'string' was found on type '{ weak: string; medium: string; strong: string; }'.
+components/auth/ForgotPasswordForm.tsx(350,15): error TS2322: Type '{ label: string; placeholder: string; value: string; onChangeText: (text: string) => void; error: string; secureTextEntry: true; showToggle: true; icon: Element; autoComplete: "new-password"; }' is not assignable to type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+  Property 'onChangeText' does not exist on type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'. Did you mean 'onChange'?
+components/auth/Input.tsx(30,7): error TS2339: Property 'onChangeText' does not exist on type 'InputProps'.
+components/auth/Input.tsx(53,13): error TS2322: Type 'ForwardedRef<HTMLInputElement>' is not assignable to type 'Ref<_TextInputInstance> | undefined'.
+  Type '(instance: HTMLInputElement | null) => void' is not assignable to type 'Ref<_TextInputInstance> | undefined'.
+    Type '(instance: HTMLInputElement | null) => void' is not assignable to type '(instance: _TextInputInstance | null) => void | (() => VoidOrUndefinedOnly)'.
+      Types of parameters 'instance' and 'instance' are incompatible.
+        Type '_TextInputInstance | null' is not assignable to type 'HTMLInputElement | null'.
+          Type '_TextInputInstance' is missing the following properties from type 'HTMLInputElement': accept, align, alt, autocomplete, and 333 more.
+components/auth/Input.tsx(57,13): error TS2322: Type 'string | number | readonly string[] | undefined' is not assignable to type 'string | undefined'.
+  Type 'number' is not assignable to type 'string'.
+components/auth/Input.tsx(58,13): error TS2322: Type 'FocusEventHandler<HTMLInputElement>' is not assignable to type '(e: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown'.
+  Types of parameters 'event' and 'e' are incompatible.
+    Property 'relatedTarget' is missing in type 'Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; dispatchConfig: Readonly<...>; ... 10 more ...; type: string | undefined; }>' but required in type 'FocusEvent<HTMLInputElement, Element>'.
+components/auth/Input.tsx(59,13): error TS2322: Type 'FocusEventHandler<HTMLInputElement>' is not assignable to type '(e: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown'.
+  Types of parameters 'event' and 'e' are incompatible.
+    Property 'relatedTarget' is missing in type 'Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; dispatchConfig: Readonly<...>; ... 10 more ...; type: string | undefined; }>' but required in type 'FocusEvent<HTMLInputElement, Element>'.
+components/auth/Input.tsx(62,15): error TS2322: Type 'false | "" | 0 | 0n | { paddingLeft: number; } | null | undefined' is not assignable to type 'StyleProp<Readonly<Partial<TextStyle>>>'.
+  Type '0' is not assignable to type 'StyleProp<Readonly<Partial<TextStyle>>>'.
+components/auth/Input.tsx(66,13): error TS2322: Type '"none" | "sentences" | "words" | "characters" | "off" | (string & {}) | "on"' is not assignable to type 'AutoCapitalize | undefined'.
+  Type '"off"' is not assignable to type 'AutoCapitalize | undefined'.
+components/auth/Input.tsx(67,13): error TS2322: Type 'string | false' is not assignable to type 'boolean | undefined'.
+  Type 'string' is not assignable to type 'boolean | undefined'.
+components/auth/LoginForm.tsx(184,13): error TS2322: Type '{ label: string; placeholder: string; value: string; onChangeText: (text: string) => void; error: string; icon: Element; autoCapitalize: "none"; autoComplete: "email"; disabled: boolean; }' is not assignable to type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+  Property 'onChangeText' does not exist on type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'. Did you mean 'onChange'?
+components/auth/LoginForm.tsx(195,13): error TS2322: Type '{ label: string; placeholder: string; value: string; onChangeText: (text: string) => void; error: string; secureTextEntry: true; showToggle: true; icon: Element; autoComplete: "password"; disabled: boolean; }' is not assignable to type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+  Property 'onChangeText' does not exist on type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'. Did you mean 'onChange'?
+components/auth/OTPInput.tsx(29,38): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/auth/OTPInput.tsx(55,27): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/auth/OTPInput.tsx(59,27): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/auth/OTPInput.tsx(70,27): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/auth/OTPInput.tsx(84,27): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/auth/OTPInput.tsx(97,13): error TS2322: Type '(el: _TextInputInstance | null) => _TextInputInstance | null' is not assignable to type 'Ref<_TextInputInstance> | undefined'.
+  Type '(el: _TextInputInstance | null) => _TextInputInstance | null' is not assignable to type '(instance: _TextInputInstance | null) => void | (() => VoidOrUndefinedOnly)'.
+    Type '_TextInputInstance | null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+      Type 'null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+components/auth/OTPInput.tsx(97,27): error TS2322: Type '_TextInputInstance | null' is not assignable to type 'RefObject<TextInputType> | null'.
+  Property 'current' is missing in type '_TextInputInstance' but required in type 'RefObject<TextInputType>'.
+components/auth/OTPInput.tsx(113,23): error TS7006: Parameter 'e' implicitly has an 'any' type.
+components/auth/PitchBackground.tsx(3,24): error TS2614: Module '"react-native-svg"' has no exported member 'useValue'. Did you mean to use 'import useValue from "react-native-svg"' instead?
+components/auth/PitchBackground.tsx(3,34): error TS2614: Module '"react-native-svg"' has no exported member 'useDerivedValue'. Did you mean to use 'import useDerivedValue from "react-native-svg"' instead?
+components/auth/PitchBackground.tsx(3,51): error TS2614: Module '"react-native-svg"' has no exported member 'withTiming'. Did you mean to use 'import withTiming from "react-native-svg"' instead?
+components/auth/PitchBackground.tsx(3,63): error TS2614: Module '"react-native-svg"' has no exported member 'runOnUI'. Did you mean to use 'import runOnUI from "react-native-svg"' instead?
+components/auth/PitchBackground.tsx(21,79): error TS7006: Parameter 't' implicitly has an 'any' type.
+components/auth/PitchBackground.tsx(89,31): error TS7006: Parameter 'line' implicitly has an 'any' type.
+components/tabs/CustomTabBar.tsx(2,62): error TS2724: '"react-native"' has no exported member named 'useAnimatedStyle'. Did you mean 'useAnimatedValue'?
+components/tabs/CustomTabBar.tsx(2,80): error TS2305: Module '"react-native"' has no exported member 'withTiming'.
+components/tabs/CustomTabBar.tsx(3,10): error TS2305: Module '"expo-router"' has no exported member 'useTabs'.
+components/tabs/CustomTabBar.tsx(33,32): error TS2339: Property 'value' does not exist on type 'AnimatedValue'.
+components/tabs/CustomTabBar.tsx(34,22): error TS2339: Property 'value' does not exist on type 'AnimatedValue'.
+components/tabs/CustomTabBar.tsx(100,13): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+components/tabs/CustomTabBar.tsx(101,10): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+components/tabs/CustomTabBar.tsx(110,28): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+components/tabs/CustomTabBar.tsx(110,33): error TS7006: Parameter 'index' implicitly has an 'any' type.
+components/ui/Avatar.tsx(150,8): error TS2304: Cannot find name 'TouchableOpacity'.
+components/ui/Avatar.tsx(165,9): error TS2304: Cannot find name 'TouchableOpacity'.
+components/ui/Badge.tsx(56,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(56,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(57,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(57,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(58,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(58,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(62,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(62,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(63,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(63,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(64,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(64,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(68,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(68,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(69,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(69,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(70,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Badge.tsx(70,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Badge.tsx(103,94): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Object literal may only specify known properties, and 'color' does not exist in type 'Partial<unknown> & Attributes'.
+components/ui/BottomSheet.tsx(16,19): error TS2724: '"react-native-reanimated"' has no exported member named 'useAnimatedGestureHandler'. Did you mean 'useAnimatedScrollHandler'?
+components/ui/BottomSheet.tsx(118,7): error TS2322: Type '(string | number)[]' is not assignable to type 'number[]'.
+  Type 'string | number' is not assignable to type 'number'.
+    Type 'string' is not assignable to type 'number'.
+components/ui/BottomSheet.tsx(135,19): error TS2345: Argument of type '((index: number) => void) | undefined' is not assignable to parameter of type '(index: number) => void'.
+  Type 'undefined' is not assignable to type '(index: number) => void'.
+components/ui/BottomSheet.tsx(141,17): error TS7006: Parameter '_' implicitly has an 'any' type.
+components/ui/BottomSheet.tsx(145,18): error TS7006: Parameter 'event' implicitly has an 'any' type.
+components/ui/BottomSheet.tsx(157,15): error TS7006: Parameter 'event' implicitly has an 'any' type.
+components/ui/BottomSheet.tsx(192,17): error TS2345: Argument of type '(() => void) | undefined' is not assignable to parameter of type '() => void'.
+  Type 'undefined' is not assignable to type '() => void'.
+components/ui/BottomSheet.tsx(193,17): error TS2345: Argument of type '((index: number) => void) | undefined' is not assignable to parameter of type '(index: number) => void'.
+  Type 'undefined' is not assignable to type '(index: number) => void'.
+components/ui/BottomSheet.tsx(201,19): error TS2345: Argument of type '(() => void) | undefined' is not assignable to parameter of type '() => void'.
+  Type 'undefined' is not assignable to type '() => void'.
+components/ui/BottomSheet.tsx(202,19): error TS2345: Argument of type '((index: number) => void) | undefined' is not assignable to parameter of type '(index: number) => void'.
+  Type 'undefined' is not assignable to type '(index: number) => void'.
+components/ui/BottomSheet.tsx(253,26): error TS2322: Type 'AnimatedStyleHandle<{ opacity: 0 | 0.5; display: "flex" | "none"; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 10 more ... | undefined'.
+components/ui/BottomSheet.tsx(282,68): error TS2322: Type '{ children: ReactNode; style: (object | undefined)[]; forceInset: { top: string; horizontal: string; }; }' is not assignable to type 'IntrinsicAttributes & Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }'.
+  Property 'forceInset' does not exist on type 'IntrinsicAttributes & Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }'.
+components/ui/Button.tsx(22,12): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(22,12): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(23,14): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(23,14): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(24,9): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(24,9): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(28,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(28,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(29,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(29,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(30,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(30,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(34,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(34,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(35,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(35,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(36,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Button.tsx(36,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Button.tsx(59,9): error TS2322: Type 'ForwardedRef<(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode>' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+  Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+    Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type '(instance: ReactNativeElement | null) => void | (() => VoidOrUndefinedOnly)'.
+      Types of parameters 'instance' and 'instance' are incompatible.
+        Type 'ReactNativeElement | null' is not assignable to type '((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null'.
+          Type 'ReactNativeElement' is not assignable to type '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode'.
+            Type 'ReactNativeElement' provides no match for the signature '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }): ReactNode'.
+components/ui/Button.tsx(157,3): error TS1117: An object literal cannot have multiple properties with the same name.
+components/ui/Card.tsx(68,17): error TS2322: Type '{ testID: string | undefined; style: object | undefined; title?: string | undefined; subtitle?: string | undefined; content?: ReactNode; action?: ReactNode; onPress?: (() => void) | undefined; children?: ReactNode; ref: any; } | { ...; } | { ...; } | { ...; }' is not assignable to type 'IntrinsicAttributes & HeroCardProps & RefAttributes<(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | ... 7 more ... | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode>'.
+  Property 'variant' is missing in type '{ testID: string | undefined; style: object | undefined; title?: string | undefined; subtitle?: string | undefined; content?: ReactNode; action?: ReactNode; onPress?: (() => void) | undefined; children?: ReactNode; ref: any; }' but required in type 'HeroCardProps'.
+components/ui/Card.tsx(70,17): error TS2322: Type '{ testID: string | undefined; style: object | undefined; title?: string | undefined; subtitle?: string | undefined; content?: ReactNode; action?: ReactNode; onPress?: (() => void) | undefined; children?: ReactNode; } | { ...; } | { ...; } | { ...; }' is not assignable to type 'IntrinsicAttributes & StatCardProps'.
+  Type '{ testID: string | undefined; style: object | undefined; title?: string | undefined; subtitle?: string | undefined; content?: ReactNode; action?: ReactNode; onPress?: (() => void) | undefined; children?: ReactNode; }' is missing the following properties from type 'StatCardProps': variant, label, value
+components/ui/Card.tsx(72,17): error TS2322: Type '{ testID: string | undefined; style: object | undefined; title?: string | undefined; subtitle?: string | undefined; content?: ReactNode; action?: ReactNode; onPress?: (() => void) | undefined; children?: ReactNode; ref: any; } | { ...; } | { ...; } | { ...; }' is not assignable to type 'IntrinsicAttributes & ListCardProps & RefAttributes<(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | ... 7 more ... | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode>'.
+  Property 'variant' is missing in type '{ testID: string | undefined; style: object | undefined; title?: string | undefined; subtitle?: string | undefined; content?: ReactNode; action?: ReactNode; onPress?: (() => void) | undefined; children?: ReactNode; ref: any; }' but required in type 'ListCardProps'.
+components/ui/Card.tsx(84,7): error TS2322: Type 'ForwardedRef<(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode>' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+  Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+    Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type '(instance: ReactNativeElement | null) => void | (() => VoidOrUndefinedOnly)'.
+      Types of parameters 'instance' and 'instance' are incompatible.
+        Type 'ReactNativeElement | null' is not assignable to type '((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null'.
+          Type 'ReactNativeElement' is not assignable to type '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode'.
+            Type 'ReactNativeElement' provides no match for the signature '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }): ReactNode'.
+components/ui/Card.tsx(120,7): error TS2322: Type 'ForwardedRef<(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode>' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+  Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+    Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type '(instance: ReactNativeElement | null) => void | (() => VoidOrUndefinedOnly)'.
+      Types of parameters 'instance' and 'instance' are incompatible.
+        Type 'ReactNativeElement | null' is not assignable to type '((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null'.
+          Type 'ReactNativeElement' is not assignable to type '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode'.
+            Type 'ReactNativeElement' provides no match for the signature '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }): ReactNode'.
+components/ui/Card.tsx(217,7): error TS2322: Type 'ForwardedRef<(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode>' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+  Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+    Type '(instance: ((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null) => void' is not assignable to type '(instance: ReactNativeElement | null) => void | (() => VoidOrUndefinedOnly)'.
+      Types of parameters 'instance' and 'instance' are incompatible.
+        Type 'ReactNativeElement | null' is not assignable to type '((props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode) | null'.
+          Type 'ReactNativeElement' is not assignable to type '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }) => ReactNode'.
+            Type 'ReactNativeElement' provides no match for the signature '(props: Omit<Readonly<Omit<TouchableWithoutFeedbackProps, "hasTVPreferredFocus" | "nextFocusDown" | "nextFocusForward" | "nextFocusLeft" | "nextFocusRight" | "nextFocusUp" | "style" | "activeOpacity" | "hostRef"> & Omit<...> & Omit<...>>, "ref"> & { ...; }): ReactNode'.
+components/ui/Chip.tsx(173,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Chip.tsx(173,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Chip.tsx(174,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Chip.tsx(174,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Chip.tsx(175,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Chip.tsx(175,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Chip.tsx(179,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Chip.tsx(179,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Chip.tsx(180,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Chip.tsx(180,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/Chip.tsx(181,7): error TS2448: Block-scoped variable 'styles' used before its declaration.
+components/ui/Chip.tsx(181,7): error TS2454: Variable 'styles' is used before being assigned.
+components/ui/index.ts(1,23): error TS2459: Module '"./Button"' declares 'ButtonProps' locally, but it is not exported.
+components/ui/index.ts(2,10): error TS2459: Module '"./Input"' declares 'Input' locally, but it is not exported.
+components/ui/index.ts(3,10): error TS2459: Module '"./OTPInput"' declares 'OTPInput' locally, but it is not exported.
+components/ui/index.ts(6,8): error TS2459: Module '"./Card"' declares 'CardProps' locally, but it is not exported.
+components/ui/index.ts(7,8): error TS2459: Module '"./Card"' declares 'DefaultCardProps' locally, but it is not exported.
+components/ui/index.ts(8,8): error TS2459: Module '"./Card"' declares 'HeroCardProps' locally, but it is not exported.
+components/ui/index.ts(9,8): error TS2459: Module '"./Card"' declares 'StatCardProps' locally, but it is not exported.
+components/ui/index.ts(10,8): error TS2459: Module '"./Card"' declares 'ListCardProps' locally, but it is not exported.
+components/ui/index.ts(13,21): error TS2459: Module '"./Chip"' declares 'ChipProps' locally, but it is not exported.
+components/ui/index.ts(17,8): error TS2459: Module '"./Badge"' declares 'BadgeProps' locally, but it is not exported.
+components/ui/index.ts(22,36): error TS2724: '"./Avatar"' has no exported member named 'AvatarProps'. Did you mean 'AvatarGroup'?
+components/ui/index.ts(23,10): error TS2724: '"./BottomSheet"' has no exported member named 'BottomSheet'. Did you mean 'BottomSheetRef'?
+components/ui/index.ts(35,10): error TS2459: Module '"./Skeleton"' declares 'Skeleton' locally, but it is not exported.
+components/ui/index.ts(35,41): error TS2459: Module '"./Skeleton"' declares 'SkeletonProps' locally, but it is not exported.
+components/ui/Input.tsx(89,13): error TS2322: Type 'ForwardedRef<TextInputType>' is not assignable to type 'Ref<_TextInputInstance> | undefined'.
+  Type '(instance: TextInputType | null) => void' is not assignable to type 'Ref<_TextInputInstance> | undefined'.
+    Type '(instance: TextInputType | null) => void' is not assignable to type '(instance: _TextInputInstance | null) => void | (() => VoidOrUndefinedOnly)'.
+      Types of parameters 'instance' and 'instance' are incompatible.
+        Type '_TextInputInstance | null' is not assignable to type 'TextInputType | null'.
+          Type '_TextInputInstance' is not assignable to type 'TextInputType'.
+            Type '_TextInputInstance' is not assignable to type 'InternalTextInput'.
+              Type '_TextInputInstance' provides no match for the signature '(props: Omit<TextInputProps, "ref"> & { ref?: Ref<_TextInputInstance> | undefined; }): ReactNode'.
+components/ui/Input.tsx(151,17): error TS2304: Cannot find name 'multiline'.
+components/ui/OTPInput.tsx(51,33): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(59,33): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(62,51): error TS2339: Property 'blur' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(68,31): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(88,61): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(98,58): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(100,58): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(110,56): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(124,109): error TS2339: Property 'focus' does not exist on type 'TextInputType'.
+components/ui/OTPInput.tsx(128,26): error TS2322: Type '_TextInputInstance | null' is not assignable to type 'TextInputType | null'.
+  Type '_TextInputInstance' is not assignable to type 'TextInputType'.
+    Type '_TextInputInstance' is not assignable to type 'InternalTextInput'.
+      Type '_TextInputInstance' provides no match for the signature '(props: Omit<TextInputProps, "ref"> & { ref?: Ref<_TextInputInstance> | undefined; }): ReactNode'.
+components/ui/OTPInput.tsx(151,13): error TS2559: Type 'string' has no properties in common with type 'Readonly<{ min?: number | undefined; max?: number | undefined; now?: number | undefined; text?: string | undefined; }>'.
+components/ui/OTPInput.tsx(160,11): error TS2322: Type '{ style: { position: "absolute"; width: number; height: number; opacity: number; pointerEvents: "none"; }; value: string; onChangeText: (text: string) => void; onFocus: () => void; onBlur: () => void; onPaste: (e: any) => void; ... 7 more ...; autoFocus: boolean; }' is not assignable to type 'IntrinsicAttributes & Omit<TextInputProps, "ref"> & { ref?: Ref<_TextInputInstance> | undefined; }'.
+  Property 'onPaste' does not exist on type 'IntrinsicAttributes & Omit<TextInputProps, "ref"> & { ref?: Ref<_TextInputInstance> | undefined; }'.
+components/ui/Skeleton.tsx(135,17): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(144,19): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(151,19): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(158,19): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(165,19): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(180,21): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(189,23): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(196,23): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(204,21): error TS2322: Type 'AnimatedStyleHandle<{ opacity: number; transform?: undefined; } | { transform: { translateX: 300; }[]; opacity?: undefined; }>' is not assignable to type 'false | void | "" | AnimatedNode | AnimatedAddition | AnimatedSubtraction | AnimatedDivision | AnimatedMultiplication | ... 9 more ... | null'.
+components/ui/Skeleton.tsx(273,23): error TS2322: Type '"stat"' is not assignable to type 'SkeletonVariant | undefined'.
+components/ui/Skeleton.tsx(274,23): error TS2322: Type '"stat"' is not assignable to type 'SkeletonVariant | undefined'.
+components/ui/Skeleton.tsx(275,23): error TS2322: Type '"stat"' is not assignable to type 'SkeletonVariant | undefined'.
+components/ui/Skeleton.tsx(276,23): error TS2322: Type '"stat"' is not assignable to type 'SkeletonVariant | undefined'.
+components/ui/Toast.tsx(269,13): error TS2339: Property 'current' does not exist on type 'ToastRef'.
+components/ui/Toast.tsx(273,13): error TS2339: Property 'current' does not exist on type 'ToastRef'.
+components/ui/Toast.tsx(277,13): error TS2339: Property 'current' does not exist on type 'ToastRef'.
+hooks/useAuth.ts(57,25): error TS2339: Property 'id' does not exist on type 'AuthTokenData'.
